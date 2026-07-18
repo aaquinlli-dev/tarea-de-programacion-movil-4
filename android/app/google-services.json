@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1041818379869",
+    "project_id": "camara-y-foto",
+    "storage_bucket": "camara-y-foto.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1041818379869:android:7b2377c24626d7cc204fb4",
+        "android_client_info": {
+          "package_name": "camara.foto2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVAErHJchbxpVbVNYoT2LGUKKSa9mKeU4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
